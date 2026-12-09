@@ -5,7 +5,7 @@ class Solution {
             char ch = s.charAt(i);
             freq[ch - 'a']++;
         }
-        int idx = -1;
+        
         for(int i = 0; i < s.length(); i++){
             char ch = s.charAt(i);
             if(freq[ch - 'a'] == 1){
