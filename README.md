@@ -515,6 +515,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Parneetk104/Dsa-LeetCode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1678-goal-parser-interpretation](https://github.com/Parneetk104/Dsa-LeetCode/tree/master/1678-goal-parser-interpretation) |
 | [1763-longest-nice-substring](https://github.com/Parneetk104/Dsa-LeetCode/tree/master/1763-longest-nice-substring) |
+| [1844-replace-all-digits-with-characters](https://github.com/Parneetk104/Dsa-LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/Parneetk104/Dsa-LeetCode/tree/master/1859-sorting-the-sentence) |
 | [2000-reverse-prefix-of-word](https://github.com/Parneetk104/Dsa-LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2129-capitalize-the-title](https://github.com/Parneetk104/Dsa-LeetCode/tree/master/2129-capitalize-the-title) |
